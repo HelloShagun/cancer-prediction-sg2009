@@ -145,5 +145,5 @@ Testing/
 #   it is recommended to include poetry.lock in version control.
 #poetry.lock
 
-# Pylance
+# Pylanceg
 .ipynb_checkpoints/
